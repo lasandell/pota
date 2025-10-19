@@ -245,5 +245,18 @@
     "lon": "-85.5947",
     "qsos": 20,
     "web": "https://tnstateparks.com/parks/burgess-falls"
+  },
+  {
+    "date": "20251018",
+    "time": "1608",
+    "sig": "POTA",
+    "ref": "US-2940",
+    "name": "Cummins Falls",
+    "type": "State Park",
+    "grid": "EM76FG",
+    "lat": "36.253",
+    "lon": "-85.5658",
+    "qsos": 12,
+    "web": "https://tnstateparks.com/parks/cummins-falls"
   }
 ]
