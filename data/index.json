@@ -258,5 +258,18 @@
     "lon": "-85.5658",
     "qsos": 12,
     "web": "https://tnstateparks.com/parks/cummins-falls"
+  },
+  {
+    "date": "20260104",
+    "time": "1854",
+    "sig": "POTA",
+    "ref": "US-2932",
+    "name": "Bledsoe Creek",
+    "type": "State Park",
+    "grid": "EM66TJ",
+    "lat": "36.3797",
+    "lon": "-86.3567",
+    "qsos": 15,
+    "web": "https://tnstateparks.com/parks/bledsoe-creek"
   }
 ]
