@@ -10,7 +10,10 @@
     "lat": "36.1018",
     "lon": "-86.529",
     "qsos": 11,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/couchville-cedar-glade.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/couchville-cedar-glade.html",
+    "rig": "Elecraft KH1",
+    "ant": "Elecraft AX2",
+    "pwr": 5
   },
   {
     "date": "20241102",
@@ -23,7 +26,10 @@
     "lat": "36.3797",
     "lon": "-86.3567",
     "qsos": 15,
-    "web": "https://tnstateparks.com/parks/bledsoe-creek"
+    "web": "https://tnstateparks.com/parks/bledsoe-creek",
+    "rig": "Elecraft KX2",
+    "ant": "Par EFT-10/20/40",
+    "pwr": 10
   },
   {
     "date": "20250301",
@@ -36,7 +42,10 @@
     "lat": "36.0948",
     "lon": "-86.5504",
     "qsos": 20,
-    "web": "https://tnstateparks.com/parks/long-hunter"
+    "web": "https://tnstateparks.com/parks/long-hunter",
+    "rig": "Elecraft KX2",
+    "ant": "Elecraft AX2",
+    "pwr": 10
   },
   {
     "date": "20250308",
@@ -49,7 +58,10 @@
     "lat": "36.1229",
     "lon": "-87.0986",
     "qsos": 29,
-    "web": "https://tnstateparks.com/parks/harpeth-river"
+    "web": "https://tnstateparks.com/parks/harpeth-river",
+    "rig": "Elecraft KH1",
+    "ant": "Attached Whip",
+    "pwr": 5
   },
   {
     "date": "20250322",
@@ -62,7 +74,10 @@
     "lat": "36.0916",
     "lon": "-86.3309",
     "qsos": 20,
-    "web": "https://tnstateparks.com/parks/cedars-of-lebanon"
+    "web": "https://tnstateparks.com/parks/cedars-of-lebanon",
+    "rig": "Elecraft KX2",
+    "ant": "Elecraft AX2",
+    "pwr": 10
   },
   {
     "date": "20250330",
@@ -75,7 +90,10 @@
     "lat": "36.0912",
     "lon": "-87.2807",
     "qsos": 78,
-    "web": "https://tnstateparks.com/parks/montgomery-bell"
+    "web": "https://tnstateparks.com/parks/montgomery-bell",
+    "rig": "Elecraft KX2",
+    "ant": "SharkRF Hamstick",
+    "pwr": 10
   },
   {
     "date": "20250413",
@@ -88,7 +106,10 @@
     "lat": "36.0768",
     "lon": "-86.3958",
     "qsos": 14,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/na-na-vesta-cedar-glade.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/na-na-vesta-cedar-glade.html",
+    "rig": "Elecraft KH1",
+    "ant": "Attached Whip",
+    "pwr": 5
   },
   {
     "date": "20250413",
@@ -101,7 +122,10 @@
     "lat": "36.0333",
     "lon": "-86.369",
     "qsos": 12,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/john-hester-lane-cedar-glades.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/john-hester-lane-cedar-glades.html",
+    "rig": "Elecraft KH1",
+    "ant": "Attached Whip",
+    "pwr": 5
   },
   {
     "date": "20250413",
@@ -114,7 +138,10 @@
     "lat": "36.0666",
     "lon": "-86.6003",
     "qsos": 12,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/na-na-mount-view-glade.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/na-na-mount-view-glade.html",
+    "rig": "Elecraft KH1",
+    "ant": "Attached Whip",
+    "pwr": 5
   },
   {
     "date": "20250427",
@@ -127,7 +154,10 @@
     "lat": "36.2716",
     "lon": "-86.9057",
     "qsos": 10,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/beaman-park.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/beaman-park.html",
+    "rig": "Elecraft KX2",
+    "ant": "SharkRF Hamstick",
+    "pwr": 10
   },
   {
     "date": "20250504",
@@ -140,7 +170,10 @@
     "lat": "36.057",
     "lon": "-86.796",
     "qsos": 11,
-    "web": "https://tnstateparks.com/parks/radnor-lake"
+    "web": "https://tnstateparks.com/parks/radnor-lake",
+    "rig": "Elecraft KX2",
+    "ant": "SharkRF Hamstick",
+    "pwr": 10
   },
   {
     "date": "20250510",
@@ -153,7 +186,10 @@
     "lat": "35.9457",
     "lon": "-87.3203",
     "qsos": 10,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-west-region/west-region/john-noel-at-bon-aqua.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-west-region/west-region/john-noel-at-bon-aqua.html",
+    "rig": "Yaesu FT-897",
+    "ant": "MFJ-1979",
+    "pwr": 100
   },
   {
     "date": "20250510",
@@ -166,7 +202,10 @@
     "lat": "35.5891",
     "lon": "-86.6989",
     "qsos": 11,
-    "web": "https://tnstateparks.com/parks/henry-horton"
+    "web": "https://tnstateparks.com/parks/henry-horton",
+    "rig": "Yaesu FT-897",
+    "ant": "SharkRF Hamstick",
+    "pwr": 100
   },
   {
     "date": "20250517",
@@ -179,7 +218,10 @@
     "lat": "35.8585",
     "lon": "-86.2954",
     "qsos": 10,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/flat-rock-cedar-glades-and-barrens.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/flat-rock-cedar-glades-and-barrens.html",
+    "rig": "Yaesu FT-897",
+    "ant": "MFJ-1979",
+    "pwr": 100
   },
   {
     "date": "20250517",
@@ -192,7 +234,10 @@
     "lat": "35.4912",
     "lon": "-86.1032",
     "qsos": 10,
-    "web": "https://tnstateparks.com/parks/old-stone-fort"
+    "web": "https://tnstateparks.com/parks/old-stone-fort",
+    "rig": "Yaesu FT-897",
+    "ant": "MFJ-1979",
+    "pwr": 100
   },
   {
     "date": "20250630",
@@ -205,20 +250,26 @@
     "lat": "42.1163",
     "lon": "-80.1518",
     "qsos": 12,
-    "web": "https://www.dcnr.pa.gov/StateParks/FindAPark/PresqueIsleStatePark/Pages/default.aspx"
+    "web": "https://www.dcnr.pa.gov/StateParks/FindAPark/PresqueIsleStatePark/Pages/default.aspx",
+    "rig": "Elecraft KX2",
+    "ant": "Elecraft AX2",
+    "pwr": 10
   },
   {
-  "date": "20250823",
-  "time": "1549",
-  "sig": "POTA",
-  "ref": "US-2944",
-  "name": "Edgar Evins",
-  "type": "State Park",
-  "grid": "EM76CB",
-  "lat": "36.0807",
-  "lon": "-85.8165",
-  "qsos": 18,
-  "web": "https://tnstateparks.com/parks/edgar-evins"
+    "date": "20250823",
+    "time": "1549",
+    "sig": "POTA",
+    "ref": "US-2944",
+    "name": "Edgar Evins",
+    "type": "State Park",
+    "grid": "EM76CB",
+    "lat": "36.0807",
+    "lon": "-85.8165",
+    "qsos": 18,
+    "web": "https://tnstateparks.com/parks/edgar-evins",
+    "rig": "Yaesu FT-891",
+    "ant": "SharkRF Hamstick",
+    "pwr": 100
   },
   {
     "date": "20250823",
@@ -231,7 +282,10 @@
     "lat": "36.0534",
     "lon": "-85.6223",
     "qsos": 13,
-    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/na-na-window-cliffs.html"
+    "web": "https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/na-na-window-cliffs.html",
+    "rig": "Yaesu FT-891",
+    "ant": "SharkRF Hamstick",
+    "pwr": 100
   },
   {
     "date": "20250823",
@@ -244,7 +298,10 @@
     "lat": "36.0441",
     "lon": "-85.5947",
     "qsos": 20,
-    "web": "https://tnstateparks.com/parks/burgess-falls"
+    "web": "https://tnstateparks.com/parks/burgess-falls",
+    "rig": "Yaesu FT-891",
+    "ant": "SharkRF Hamstick",
+    "pwr": 100
   },
   {
     "date": "20251018",
@@ -257,7 +314,10 @@
     "lat": "36.253",
     "lon": "-85.5658",
     "qsos": 12,
-    "web": "https://tnstateparks.com/parks/cummins-falls"
+    "web": "https://tnstateparks.com/parks/cummins-falls",
+    "rig": "Yaesu FT-891",
+    "ant": "Yaesu ATAS-120A",
+    "pwr": 100
   },
   {
     "date": "20260104",
@@ -270,6 +330,9 @@
     "lat": "36.3797",
     "lon": "-86.3567",
     "qsos": 15,
-    "web": "https://tnstateparks.com/parks/bledsoe-creek"
+    "web": "https://tnstateparks.com/parks/bledsoe-creek",
+    "rig": "Yaesu FT-897",
+    "ant": "Yaesu ATAS-120A",
+    "pwr": 100
   }
 ]

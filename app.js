@@ -84,7 +84,10 @@ function createMyPopupContent(parkData) {
     const view = {
         parkLink: `<a href="${parkData.web || '#'}" target="_blank">${fullParkName}</a>`,
         activationDate: displayDate || 'N/A',
-        qsos: parkData.qsos || 0
+        qsos: parkData.qsos || 0,
+        rig: parkData.rig,
+        ant: parkData.ant,
+        pwr: parkData.pwr
     };
     return Mustache.render(template, view);
 }
