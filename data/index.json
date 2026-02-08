@@ -331,7 +331,23 @@
     "lon": "-86.3567",
     "qsos": 15,
     "web": "https://tnstateparks.com/parks/bledsoe-creek",
-    "rig": "Yaesu FT-897",
+    "rig": "Yaesu FT-891",
+    "ant": "Yaesu ATAS-120A",
+    "pwr": 100
+  },
+  {
+    "date": "20260208",
+    "time": "1807",
+    "sig": "POTA",
+    "ref": "US-7610",
+    "name": "Old Hickory",
+    "type": "Wildlife Management Area",
+    "grid": "EM66UH",
+    "lat": "36.3183",
+    "lon": "-86.2899",
+    "qsos": 39,
+    "web": "https://www.tn.gov/twra/wildlife-management-areas/middle-tennessee-r2/old-hickory-wma.html",
+    "rig": "Yaesu FT-891",
     "ant": "Yaesu ATAS-120A",
     "pwr": 100
   }
