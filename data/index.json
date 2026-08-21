@@ -350,5 +350,21 @@
     "rig": "Yaesu FT-891",
     "ant": "Yaesu ATAS-120A",
     "pwr": 100
+  },
+  {
+    "date": "20260821",
+    "time": "1732",
+    "sig": "POTA",
+    "ref": "US-1048",
+    "name": "Monte Sano",
+    "type": "State Park",
+    "grid": "EM64RR",
+    "lat": "34.7228",
+    "lon": "-86.5309",
+    "qsos": 12,
+    "web": "https://www.alapark.com/parks/monte-sano-state-park",
+    "rig": "Yaesu FT-891",
+    "ant": "Yaesu ATAS-120A",
+    "pwr": 100
   }
 ]
