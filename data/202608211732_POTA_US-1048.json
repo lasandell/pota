@@ -36,7 +36,14 @@
     "state": "QC",
     "name": "ALAIN MICHAUD",
     "web": "https://www.qrz.com/db/VE2KLW",
-    "pic": "https://cdn-xml.qrz.com/w/ve2klw/Snoopy240x300clr.jpg"
+    "pic": "https://cdn-xml.qrz.com/w/ve2klw/Snoopy240x300clr.jpg",
+    "sig_ref": "CA-0957",
+    "sig_name": "Boisé de Tequenonday",
+    "sig_type": "Forest Reserve",
+    "sig_grid": "FN46IS",
+    "sig_lat": "46.7582",
+    "sig_lon": "-71.2712",
+    "sig_web": "https://www.capitale.gouv.qc.ca/sites-de-la-capitale/parcs/boise-de-tequenonday/"
   },
   {
     "date": "20260821",
@@ -49,7 +56,14 @@
     "state": "NE",
     "name": "MYRON O HALE",
     "web": "https://www.qrz.com/db/AE0YM",
-    "pic": "https://cdn-xml.qrz.com/m/ae0ym/POTATruch.jpg"
+    "pic": "https://cdn-xml.qrz.com/m/ae0ym/POTATruch.jpg",
+    "sig_ref": "US-5657",
+    "sig_name": "Standing Bear Lake",
+    "sig_type": "State Recreation Area",
+    "sig_grid": "EN11WH",
+    "sig_lat": "41.316",
+    "sig_lon": "-96.1275",
+    "sig_web": "https://www.recreation.gov/camping/gateways/294"
   },
   {
     "date": "20260821",
@@ -62,7 +76,14 @@
     "state": "MA",
     "name": "PAUL M KOPLOW",
     "web": "https://www.qrz.com/db/WA1VEI",
-    "pic": "https://cdn-xml.qrz.com/i/wa1vei/QRZ_Photo.JPG"
+    "pic": "https://cdn-xml.qrz.com/i/wa1vei/QRZ_Photo.JPG",
+    "sig_ref": "US-0321",
+    "sig_name": "Great Meadows",
+    "sig_type": "National Wildlife Refuge",
+    "sig_grid": "FN42HJ",
+    "sig_lat": "42.4013",
+    "sig_lon": "-71.3725",
+    "sig_web": "https://www.fws.gov/refuge/great_meadows/"
   },
   {
     "date": "20260821",
@@ -100,7 +121,14 @@
     "state": "NJ",
     "name": "DEAN G MARZOCCA",
     "web": "https://www.qrz.com/db/N2TNN",
-    "pic": "https://cdn-xml.qrz.com/n/n2tnn/me_again.jpg"
+    "pic": "https://cdn-xml.qrz.com/n/n2tnn/me_again.jpg",
+    "sig_ref": "US-1626",
+    "sig_name": "Parvin",
+    "sig_type": "State Park",
+    "sig_grid": "FM29KM",
+    "sig_lat": "39.5106",
+    "sig_lon": "-75.1328",
+    "sig_web": "https://www.state.nj.us/dep/parksandforests/parks/parvin.html"
   },
   {
     "date": "20260821",
@@ -126,7 +154,14 @@
     "state": "CT",
     "name": "DAVID L TIPPING",
     "web": "https://www.qrz.com/db/NZ1J",
-    "pic": "https://cdn-xml.qrz.com/j/nz1j/WB3.jpg"
+    "pic": "https://cdn-xml.qrz.com/j/nz1j/WB3.jpg",
+    "sig_ref": "US-1728",
+    "sig_name": "Wharton Brook",
+    "sig_type": "State Park",
+    "sig_grid": "FN31NK",
+    "sig_lat": "41.4251",
+    "sig_lon": "-72.8376",
+    "sig_web": "https://portal.ct.gov/DEEP/State-Parks/Parks/Wharton-Brook-State-Park"
   },
   {
     "date": "20260821",
@@ -138,7 +173,14 @@
     "city": "VENICE",
     "state": "FL",
     "name": "KENNETH F YASI",
-    "web": "https://www.qrz.com/db/NS1C"
+    "web": "https://www.qrz.com/db/NS1C",
+    "sig_ref": "US-2384",
+    "sig_name": "Camden Hills",
+    "sig_type": "State Park",
+    "sig_grid": "FN54LF",
+    "sig_lat": "44.2305",
+    "sig_lon": "-69.0492",
+    "sig_web": "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/index.pl?search_radio=1&state_park=14&historic_site=&public_reserved_land=&shared_use_trails=&town=&distance=&submit=Go+%BB"
   },
   {
     "date": "20260821",
@@ -151,6 +193,13 @@
     "state": "ON",
     "name": "THOMAS NORMAN ROSEBUSH",
     "web": "https://www.qrz.com/db/VE3KZE",
-    "pic": "https://cdn-xml.qrz.com/e/ve3kze/4_4338_967F_F70F49F723AF_1_201_a.jpeg"
+    "pic": "https://cdn-xml.qrz.com/e/ve3kze/4_4338_967F_F70F49F723AF_1_201_a.jpeg",
+    "sig_ref": "CA-1576",
+    "sig_name": "Petticoat Creek",
+    "sig_type": "Conservation Area",
+    "sig_grid": "FN03KT",
+    "sig_lat": "43.8011",
+    "sig_lon": "-79.1132",
+    "sig_web": "https://trca.ca/parks/petticoat-creek-conservation-area/"
   }
 ]
