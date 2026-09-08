@@ -366,5 +366,21 @@
     "rig": "Yaesu FT-891",
     "ant": "Yaesu ATAS-120A",
     "pwr": 100
+  },
+  {
+    "date": "20260908",
+    "time": "1810",
+    "sig": "POTA",
+    "ref": "US-1350",
+    "name": "Erie Bluffs",
+    "type": "State Park",
+    "grid": "EN92TA",
+    "lat": "42.0153",
+    "lon": "-80.376",
+    "qsos": 13,
+    "web": "https://www.dcnr.pa.gov/StateParks/FindAPark/ErieBluffsStatePark/Pages/default.aspx",
+    "rig": "Yaesu FT-891",
+    "ant": "MFJ-1979",
+    "pwr": 100
   }
 ]
